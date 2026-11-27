@@ -45,13 +45,17 @@
 - Ajuste de hiperparámetros y análisis de errores por segmentos.
 - Interpretación de la importancia de variables (próximo paso: SHAP).
 
-<!--
-PROYECTOS OCULTOS: descomenta solo los que existan de verdad,
-con el enlace correcto a tu usuario (educhamizo) y datos reales.
-
 ### 🧠 [Generative Adversarial Networks (GANs)](https://github.com/educhamizo/gan-implementation)
 *TensorFlow, Keras, Python*
 - Implementación de redes generativas adversarias para generación de imágenes
+- Redes convolucionales y revisión bibliográfica del tema
+
+### 🗄️ [Base de datos de Semana Santa](https://github.com/educhamizo/base-datos-semanasanta)
+- Base de datos sobre la Semana Santa
+
+<!--
+PROYECTOS OCULTOS: descomenta solo los que existan de verdad,
+con el enlace correcto a tu usuario (educhamizo) y datos reales.
 
 ### 🏥 [Medical Image Classification](https://github.com/educhamizo/medical-image-classification)
 *CNN, Transfer Learning*
