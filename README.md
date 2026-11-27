@@ -45,12 +45,12 @@
 - Ajuste de hiperparámetros y análisis de errores por segmentos.
 - Interpretación de la importancia de variables (próximo paso: SHAP).
 
-### 🧠 [Generative Adversarial Networks (GANs)](https://github.com/educhamizo/gan-implementation)
+### 🧠 [Generative Adversarial Networks (GANs)](projects/GANs)
 *TensorFlow, Keras, Python*
 - Implementación de redes generativas adversarias para generación de imágenes
 - Redes convolucionales y revisión bibliográfica del tema
 
-### 🗄️ [Base de datos de Semana Santa](https://github.com/educhamizo/base-datos-semanasanta)
+### 🗄️ [Base de datos de Semana Santa](projects/base-datos-semanasanta)
 - Base de datos sobre la Semana Santa
 
 <!--
